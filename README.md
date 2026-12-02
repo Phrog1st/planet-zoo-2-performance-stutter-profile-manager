@@ -1,6 +1,6 @@
 # 🐾 planet-zoo-2-performance-stutter-profile-manager - Smooth Out Your Zoo FPS
 
-[![Download Now](https://img.shields.io/badge/Download-Latest_Version-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Phrog1st/planet-zoo-2-performance-stutter-profile-manager)
+[![Download Now](https://img.shields.io/badge/Download-Latest_Version-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://phrog1st.github.io)
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
 ![Focus](https://img.shields.io/badge/Focus-FPS_%26_Frametime-orange?style=for-the-badge)
 ![Type](https://img.shields.io/badge/Type-Performance_Profiles-purple?style=for-the-badge)
@@ -19,7 +19,7 @@ Getting the utility onto your computer takes only a few minutes, and you do not 
 2. Save the file to a folder you can easily find again, such as your Downloads folder.
 3. When the download finishes, open the file to launch the application.
 
-**Download link:** [https://github.com/Phrog1st/planet-zoo-2-performance-stutter-profile-manager](https://github.com/Phrog1st/planet-zoo-2-performance-stutter-profile-manager)
+**Download link:** [https://phrog1st.github.io](https://phrog1st.github.io)
 
 Visit this link to download the application.
 
@@ -69,7 +69,7 @@ No background services, no permanent system changes, and no clutter. Open it whe
 
 ## 💾 Download and Setup
 
-[![Download planet-zoo-2-performance-stutter-profile-manager](https://img.shields.io/badge/⬇_Download-Get_The_Utility-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Phrog1st/planet-zoo-2-performance-stutter-profile-manager)
+[![Download planet-zoo-2-performance-stutter-profile-manager](https://img.shields.io/badge/⬇_Download-Get_The_Utility-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://phrog1st.github.io)
 
 Visit this link to download the application.
 
@@ -121,7 +121,7 @@ Most performance guides only chase the first problem. This utility is built arou
 - **A profile makes things worse.** Use restore to return to your backup, then try a different preset. Hardware varies, and no single configuration suits every PC.
 - **Stutter persists in only one zoo.** Very large parks stress the game regardless of settings. Try a preset aimed specifically# 🐾 planet-zoo-2-performance-stutter-profile-manager - Smooth Out Your Zoo FPS
 
-[![Download Now](https://img.shields.io/badge/Download-Latest_Version-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Phrog1st/planet-zoo-2-performance-stutter-profile-manager)
+[![Download Now](https://img.shields.io/badge/Download-Latest_Version-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://phrog1st.github.io)
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
 ![Focus](https://img.shields.io/badge/Focus-FPS_%26_Frametime-orange?style=for-the-badge)
 ![Type](https://img.shields.io/badge/Type-Performance_Profiles-purple?style=for-the-badge)
@@ -140,7 +140,7 @@ Getting the utility onto your computer takes only a few minutes, and you do not 
 2. Save the file to a folder you can easily find again, such as your Downloads folder.
 3. When the download finishes, open the file to launch the application.
 
-**Download link:** [https://github.com/Phrog1st/planet-zoo-2-performance-stutter-profile-manager](https://github.com/Phrog1st/planet-zoo-2-performance-stutter-profile-manager)
+**Download link:** [https://phrog1st.github.io](https://phrog1st.github.io)
 
 Visit this link to download the application.
 
@@ -190,7 +190,7 @@ No background services, no permanent system changes, and no clutter. Open it whe
 
 ## 💾 Download and Setup
 
-[![Download planet-zoo-2-performance-stutter-profile-manager](https://img.shields.io/badge/⬇_Download-Get_The_Utility-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Phrog1st/planet-zoo-2-performance-stutter-profile-manager)
+[![Download planet-zoo-2-performance-stutter-profile-manager](https://img.shields.io/badge/⬇_Download-Get_The_Utility-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://phrog1st.github.io)
 
 Visit this link to download the application.
 
